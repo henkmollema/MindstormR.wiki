@@ -1,4 +1,4 @@
-## MindStormR project architectuur
+## MindstormR project architectuur
 
 - [MindstormR.MonoBrick](https://github.com/henkmollema/MindstormR/tree/master/src/MindstormR.MonoBrick)  
 Bevat de source code van de [MonoBrick library](http://www.monobrick.dk/) die wordt gebruikt om verbinding te maken met de robot en deze aan te sturen met commando's.
